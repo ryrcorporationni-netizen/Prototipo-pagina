@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Remodeling Company | TORUNO M L.L.C</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="img/logos.png" alt="Toruno M LLC Logo" height="50" class="me-2">
+      <span class="fw-bold">TORUNO M L.L.C</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-center">
+        <li class="nav-item"><a class="nav-link" href="#home" data-i18n="nav_home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services" data-i18n="nav_services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="nav_projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav_contact">Contact</a></li>
+        
+        <li class="nav-item dropdown ms-lg-3">
+          <a class="nav-link dropdown-toggle btn btn-outline-primary px-3" href="#" role="button" data-bs-toggle="dropdown">
+            <i class="bi bi-globe"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="javascript:void(0)" onclick="changeLanguage('en')">English 🇺🇸</a></li>
+            <li><a class="dropdown-item" href="javascript:void(0)" onclick="changeLanguage('es')">Español 🇲🇽</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="hero d-flex align-items-center">
+    <div class="container text-white text-center">
+        <h1 data-i18n="hero_h1">Professional Remodeling Services</h1>
+        <p class="lead mt-3" data-i18n="hero_p">Framing · Sheetrock · Acoustic · Renovations</p>
+        <a href="#contact" class="btn btn-light mt-3" data-i18n="hero_btn">Request a Quote</a>
+    </div>
+</section>
+
+
+<!-- SERVICES -->
+<section id="services">
+    <div class="container text-center">
+        <h2 class="mb-5" data-i18n="serv_h2">Our Services</h2>
+
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="service-card">
+                    <div class="icon mb-3">
+                       <i class="bi bi-house-gear"></i> 
+                    </div>
+                    <h5 data-i18n="serv_1_t">Remodeling</h5>
+                    <p data-i18n="serv_1_p">Complete home and commercial renovations.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="service-card">
+                    <div class="icon mb-3">
+                        <i class="bi bi-building"></i>
+                    </div>
+                    <h5 data-i18n="serv_2_t">Framing</h5>
+                    <p data-i18n="serv_2_p">Structural framing services with precision.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="service-card">
+                    <div class="icon mb-3">
+                        <i class="bi bi-hammer"></i>
+                    </div>
+                    <h5 data-i18n="serv_3_t">Sheetrock</h5>
+                    <p data-i18n="serv_3_p">Drywall installation and finishing.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="service-card">
+                    <div class="icon mb-3">
+                        <i class="bi bi-volume-up"></i>
+                    </div>
+                    <h5 data-i18n="serv_4_t">Acoustic</h5>
+                    <p data-i18n="serv_4_p">Acoustic ceiling and sound solutions.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- GALLERY -->
+<section id="projects" class="bg-light">
+    <div class="container text-center">
+        <h2 class="mb-5" data-i18n="proj_h2">Recent Projects</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="project-card">
+                    <img src="img/1.jpeg" alt="Project 1">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="project-card">
+                    <img src="img/2.jpeg" alt="Project 2">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="project-card">
+                    <img src="img/4.jpeg" alt="Project 3">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT / QUOTE
+<section id="contact" class="contact-section">
+    <div class="container">
+        <h2 class="text-center mb-5">Request a Quote</h2>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <div class="contact-card">
+                    <form>
+
+                        <div class="mb-4">
+                            <input type="text" class="form-control custom-input" placeholder="Full Name" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <input type="email" class="form-control custom-input" placeholder="Email Address" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <input type="tel" class="form-control custom-input" placeholder="Phone Number">
+                        </div>
+
+                        <div class="mb-4">
+                            <textarea class="form-control custom-input" rows="4" placeholder="Describe your project"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 custom-btn">
+                            Send Request
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section> -->
+
+<!-- CONTACT / QUOTE PRO -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-5 mb-5 mb-lg-0">
+                <h2 class="mb-4" data-i18n="cont_h2">Request a Free Quote</h2>
+                <p class="mb-4" data-i18n="cont_p">
+                    Ready to start your project? Contact TORUNO M L.L.C today 
+                    and let’s build something exceptional together.
+                </p>
+
+                <div class="contact-info">
+                    <p><i class="bi bi-telephone-fill"></i> (123) 456-7890</p>
+                    <p><i class="bi bi-envelope-fill"></i> info@torunomllc.com</p>
+                    <p><i class="bi bi-geo-alt-fill"></i> <span data-i18n="cont_info_geo">Commercial & Residential Services</span></p>
+                    <p><i class="bi bi-clock-fill"></i> <span data-i18n="cont_info_time">Mon - Fri: 8AM - 6PM</span></p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="contact-card">
+                    <form id="contact-form"> <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <input type="text" name="user_name" class="form-control custom-input" data-i18n-placeholder="form_name" placeholder="Full Name" required>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <input type="email" name="user_email" class="form-control custom-input" data-i18n-placeholder="form_email" placeholder="Email Address" required>
+                        </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <input type="tel" name="user_phone" class="form-control custom-input" data-i18n-placeholder="form_phone" placeholder="Phone Number">
+                        </div>
+
+                        <div class="mb-4">
+                            <textarea name="message" class="form-control custom-input" rows="4" data-i18n-placeholder="form_desc" placeholder="Describe your project" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 custom-btn" data-i18n="form_btn">
+                            Get My Free Quote
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<!-- Versatile Translator Script-->
+<script src="./script/versatile_translator.js"></script>
+<!--    Comunicacion -->
+<script src="./script/contact_handler.js"></script>
+
+</body>
+</html>
